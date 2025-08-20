@@ -2,7 +2,7 @@
 import { motion } from "framer-motion";
 
 
-export default function About() {
+export function About() {
 return (
 <section id="about" className="bg-white py-20 px-6 border-t border-b border-gray-100">
 <div className="max-w-6xl mx-auto">
@@ -31,3 +31,5 @@ we’re committed to making delivery not just fast — but delightful.
 </section>
 );
 }
+
+export default About

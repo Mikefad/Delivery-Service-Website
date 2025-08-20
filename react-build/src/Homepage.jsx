@@ -1,20 +1,28 @@
-// components/Homepage.jsx
+// src/components/Homepage.jsx
 import Navbar from "./Navbar";
-import Hero from "./hero";
-import Features from "./Features";
-import About from "./About";
-import Testimonials from "./Testimonials";
-import Footer from "./Footer";
+import { Hero } from "./hero";
+import { Features } from "./Features";
+import { Process } from "./Process";
+import { Stats } from "./Stats";
+import { About } from "./About";
+import { Testimonials } from "./Testimonials";
+import { CTA } from "./CTA";
+import { Footer } from "./Footer";
 
-export default function Homepage() {
+function Homepage() {
   return (
-    <main className="font-sans bg-white text-gray-800">
+    <main className="font-sans text-gray-800 bg-white">
       <Navbar />
       <Hero />
       <Features />
+      <Process />
+      <Stats />
       <About />
       <Testimonials />
+      <CTA />
       <Footer />
     </main>
   );
 }
+
+export default Homepage;      // ✅ default export

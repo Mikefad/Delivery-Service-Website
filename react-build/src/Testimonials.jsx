@@ -22,7 +22,7 @@ quote:
 ];
 
 
-export default function Testimonials() {
+export function Testimonials() {
 return (
 <section id="testimonials" className="py-24 px-6 bg-gray-50 border-t">
 <div className="max-w-6xl mx-auto">
@@ -49,3 +49,5 @@ viewport={{ once: true }}
 </section>
 );
 }
+
+export default Testimonials
